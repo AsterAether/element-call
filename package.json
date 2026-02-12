@@ -34,7 +34,7 @@
     "test:playwright:open": "yarn test:playwright --ui",
     "links:enable": "mv .links.disabled.yaml .links.yaml & touch .links.yaml",
     "links:disable": "mv .links.yaml .links.disabled.yaml",
-    "install": "yarn build:embedded:production"
+    "prepare": "yarn build:embedded:production"
   },
   "devDependencies": {
     "@babel/core": "^7.16.5",
