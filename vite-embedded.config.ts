@@ -30,6 +30,7 @@ export default defineConfig((env) =>
                 delayed_leave_event_restart_ms: 4000,
                 delayed_leave_event_delay_ms: 18000,
               },
+              test: {"aa": 2}
             },
           },
         ]),
